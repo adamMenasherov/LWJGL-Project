@@ -1,0 +1,6 @@
+@startuml
+class SceneNode
+class TerrainNode extends SceneNode
+class TreeNode extends SceneNode
+SceneNode --> "1..*" SceneNode : children
+@enduml
